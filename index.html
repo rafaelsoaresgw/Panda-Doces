@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Panda Dulces</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+</head>
+<body>
+
+    <header>
+   
+    
+    <div class="logo">
+        <img src="img/logo-removebg-preview.png" alt="Logo Panda Dulces">
+    </div>
+    <nav id="main-nav"> 
+        <ul>
+            <li><a href="#">Inicio</a></li>
+            <li><a href="#produtos">Nuestros Dulces</a></li>
+            <li><a href="#sobre">Sobre Nosotros</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+</header>
+
+    <section class="banner">
+    <div class="banner-text">
+        <h2>Sabores Que <br>
+            Hacen La Vida Memorable.</h2>
+        <p>Escogemos cuidadosamente cada ingrediente para nuestros postres.</p>
+        <a href="https://wa.link/jz159w" target="_blank">
+            <button>Pedir aquí</button>
+        </a>
+    </div>
+</section>
+
+    <section class="produtos" id="produtos">
+        <h2>Nuestras Creaciones Artesanales</h2>
+        <div class="cards">
+            <div class="card card-clicavel" onclick="openModal('brigadeiro-chocolate')">
+                <img src="img/brigadeiro1.png" alt="Brigadeiro Chocolate">
+                <h3>Brigadeiro Brasileño de Chocolate</h3>
+                <p>Precio: 15 MXN</p>
+            </div>
+            
+            <div class="card card-clicavel" onclick="openModal('brigadeiro-beijinho')">
+                <img src="img/brigadeiro2.png" alt="Brigadeiro Beijinho">
+                <h3>Brigadeiro Brasileño de Besito</h3>
+                <p>Precio: 15 MXN</p>
+            </div>
+
+            <div class="card card-clicavel" onclick="openModal('brownie-trufa')">
+                <img src="img/brownie1.png" alt="Mini Brownie Trufa">
+                <h3>Mini Brownie Trufa</h3>
+                <p>Precio: 10 MXN</p>
+            </div>
+            
+            <div class="card card-clicavel" onclick="openModal('brownie-nuez')">
+                <img src="img/brownie3.png" alt="Mini Brownie Nuez">
+                <h3>Mini Brownie Nuez</h3>
+                <p>Precio: 10 MXN</p>
+            </div>
+        </div>
+
+        <div id="btn-cardapio-completo" class="cardapio-completo-container">
+            <button class="btn-cardapio-completo" onclick="openFullMenuModal()">VER TODO EL MENÚ</button>
+        </div>
+        
+    </section>
+
+
+    <section class="secao-banner-extra">
+        <img src="img/back.jpg" alt="Nuestras Creaciones Artesanales" class="imagem-banner-responsiva">
+    </section>
+        
+    <section class="sobre-info"> <div class="sobre-conteudo">
+        </div>
+    </section>
+
+
+<section class="secao-avaliacoes-clientes">
+        <h2>Lo que dicen nuestros clientes</h2>
+        <div class="avaliacoes-container">
+            <div class="avaliacao-card">
+                <div class="avatar-wrapper">
+                    <img src="img/model-4412723_1280.jpg" alt="Foto do Cliente Javier S." class="avatar-cliente">
+                </div>
+                <h3>Javier </h3>
+                <p>¡Los mejores dulces que he probado en vida! El sabor casero es inigualable.</p>
+                <div class="estrelas">
+                    <span class="estrela">&#9733;</span><span class="estrela">&#9733;</span><span class="estrela">&#9733;</span><span class="estrela">&#9733;</span><span class="estrela">&#9733;</span>
+                </div>
+            </div>
+
+            <div class="avaliacao-card">
+                <div class="avatar-wrapper">
+                    <img src="img/OIP.webp" alt="Foto do Cliente Miguel A." class="avatar-cliente">
+                </div>
+                <h3>Amanda </h3>
+                <p>Servicio increíble y postres que alegran el alma. ¡Mi nuevo lugar favorito!</p>
+                <div class="estrelas">
+                    <span class="estrela">&#9733;</span><span class="estrela">&#9733;</span><span class="estrela">&#9733;</span><span class="estrela">&#9733;</span><span class="estrela">&#9733;</span>
+                </div>
+            </div>
+
+            <div class="avaliacao-card">
+                <div class="avatar-wrapper">
+                    <img src="img/jaaja.webp" alt="Foto do Cliente Ricardo M." class="avatar-cliente">
+                </div>
+                <h3>Jezzy</h3>
+                <p>Siempre frescos y deliciosos. Mis hijos los aman. ¡Muy recomendados!</p>
+                <div class="estrelas">
+                    <span class="estrela">&#9733;</span><span class="estrela">&#9733;</span><span class="estrela">&#9733;</span><span class="estrela">&#9733;</span><span class="estrela">&#9733;</span>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+
+
+    <section class="sobre" id="sobre">
+    <div class="sobre-conteudo">
+        <img src="img/panda2-removebg-preview.png" alt="Panda Dulce">
+        <div>
+            <h2>Sobre Nosotros</h2>
+            <p>Desde 2025, Panda Dulces trae tradición con platillos únicos y recetas auténticas. Nuestra misión es endulzar tu vida con creaciones llenas de sabor y cariño.</p>
+            <a href="https://wa.link/jz159w" target="_blank">
+                <button>Pedir aquí</button>
+            </a>
+        </div>
+        <img src="img/panda3-removebg-preview.png" alt="Panda Dulce">
+    </div>
+</section>
+
+    <footer id="contacto">
+        <div class="social">
+        </div>
+        <p>© 2025 Panda Dulces. Todos los derechos reservados.</p>
+    </footer>
+
+    <div id="modal-container" class="modal-container" onclick="closeModalOutside(event)">
+        <div id="modal-conteudo" class="modal-conteudo">
+            <div class="modal-header">
+                <h2 id="modal-titulo"></h2> 
+                <button class="close-button" onclick="closeModal()">&times;</button>
+            </div>
+
+            <div class="modal-body">
+                <div class="modal-image">
+                    <img id="modal-imagem-produto" src="" alt="Imagen del Producto"> 
+                </div>
+
+                <div class="modal-detalhes">
+                    <h4>Descripción del Producto:</h4>
+                    <p id="modal-descricao"></p> 
+                    <p class="modal-preco">
+                        <span class="label-preco">Precio:</span> 
+                        <span id="modal-valor"></span> 
+                    </p>
+                    
+                    <div class="modal-botoes">
+                        <button class="btn-carrinho" onclick="window.open('https://wa.link/jz159w', '_blank');">Pedir aquí</button>
+                        <button class="btn-voltar" onclick="closeModal()">Volver</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="full-menu-modal-container" class="modal-container" onclick="closeFullMenuModalOutside(event)">
+        <div id="full-menu-modal-conteudo" class="modal-conteudo modal-grande">
+            <div class="modal-header">
+                <h2 id="full-menu-modal-titulo">Nuestro Menú Completo</h2>
+                <button class="close-button" onclick="closeFullMenuModal()">&times;</button>
+            </div>
+            <div class="modal-body full-menu-body">
+                <p>Cargando menú...</p>
+            </div>
+            <div class="modal-footer">
+                <button class="btn-voltar" onclick="closeFullMenuModal()">Cerrar</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Variável para rastrear se o modal de produto foi aberto a partir do menu completo
+        let openedFromFullMenu = false;
+
+        // === DADOS DOS PRODUTOS, CATEGORIZADOS ===
+        const allProductsData = {
+            "BRIGADEIRO BRASILEÑO": {
+                priceType: "LA UNIDAD",
+                basePrice: "15 MXN",
+                items: [
+                    { id: 'brigadeiro-chocolate', name: "Brigadeiro Gourmet de Chocolate Belga", image: "img/brigadeiro1.png", description: "Experimenta la intensidad del chocolate belga en nuestro brigadeiro gourmet. Textura aterciopelada, sabor profundo y una explosión de dulzura que encanta. Perfecto para los amantes del chocolate puro." },
+                    { id: 'brigadeiro-trufa', name: "Brigadeiro Trufado de Chocolate Intenso", image: "img/trufa.jpg", description: "Una fusión divina de brigadeiro y trufa. Relleno con un ganache cremoso de chocolate intenso, este dulce ofrece una experiencia sofisticada e irresistible. Ideal para paladares que aprecian la complejidad del cacao." },
+                    { id: 'brigadeiro-casadinho', name: "Brigadeiro Casadinho Clásico", image: "img/casadinho.jpg", description: "La unión perfecta del tradicional brigadeiro de chocolate y el suave brigadeiro blanco. Una combinación armoniosa de sabores y colores, con la dulzura equilibrada que agrada a todos. Un clásico reinventado con cariño." },
+                    { id: 'brigadeiro-beijinho', name: "Besito de Coco Fresco", image: "img/brigadeiro2.png", description: "Deléitate con la frescura de nuestro besito, hecho con coco rallado fresco y leche condensada en la medida justa. Una exquisitez suave y aromática, que recuerda los sabores de la infancia y celebra la dulzura tropical." }
+                ]
+            },
+            "BROWNIES MEDIANOS GOURMET": {
+                priceType: "", // Sem tipo de preço extra na descrição, apenas o preço
+                basePrice: "40 MXN",
+                items: [
+                    { id: 'brownie-nutella-diferente', name: "Brownie de Nutella Especial", image: "img/nutella.jpg", description: "Nuestro brownie gourmet elevado con generosas capas de Nutella, creando una sinfonía de sabores de chocolate y avellana. Una indulgencia irresistible para los amantes de la icónica crema." },
+                    { id: 'brownie-topping-brigadeiro', name: "Brownie con Topping de Brigadeiro Belga", image: "img/Imagem.jpg", description: "Un brownie suave y denso, coronado con una espesa y cremosa capa de nuestro brigadeiro belga exclusivo. La unión perfecta de dos pasiones en un solo bocado." },
+                    { id: 'brownie-galleta', name: "Brownie Crujiente de Galleta", image: "img/bb.jpg", description: "Combinamos la riqueza del brownie con trozos crujientes de galletas premium, añadiendo una textura sorprendente a cada bocado. Una experiencia divertida y deliciosa para tu paladar." },
+                    { id: 'brownie-frutos-rojos', name: "Brownie con Frutos Rojos Frescos", image: "img/aa.jpg", description: "El clásico brownie encuentra la acidez refrescante de los frutos rojos (arándanos, frambuesas y fresas). Una combinación vibrante que equilibra la dulzura y la ligereza." },
+                    { id: 'brownie-nuez-chispas', name: "Brownie de Nueces con Chispas de Chocolate", image: "img/brownie3.png", description: "Un brownie aterciopelado enriquecido con nueces crujientes y delicadas chispas de chocolate que se derriten en la boca. La combinación perfecta de sabores y texturas para un deleite sofisticado." },
+                    { id: 'brownie-coffee', name: "Brownie Espresso Intenso", image: "img/ll.jpg", description: "Para los amantes del café, un brownie con un toque marcado de espresso, que realza el sabor del chocolate e proporciona una experiencia aromática e energizante. Ideal para acompañar tu café o como postre." }
+                ]
+            },
+            "BROWNIES MEDIANOS": { // Nueva categoría adicionada para não misturar com os Gourmet
+                priceType: "",
+                basePrice: "35 MXN",
+                items: [
+                    { id: 'brownie-tradicional-mediano', name: "Brownie Tradicional Clásico", image: "img/rr.jpg", description: "Nuestro brownie tradicional, con la receta auténtica que garantiza una capa crujiente por fuera y un interior suave y húmedo. Pura esencia del chocolate para los puristas." },
+                    { id: 'brownie-chispas-mediano', name: "Brownie con Chispas de Chocolate", image: "img/yy.jpg", description: "La receta clásica mejorada con la adición generosa de chispas de chocolate, que se derriten suavemente en cada bocado, intensificando el placer. Un favorito para todas las edades." },
+                    { id: 'brownie-nuez-mediano', name: "Brownie de Nueces Crujientes", image: "img/uu.jpg", description: "Disfruta de la rica textura del brownie complementada por el crujido de las nueces frescas. Una combinación atemporal que añade un toque de sofisticação e sabor a madera." },
+                    { id: 'brownie-trufa-mediano', name: "Brownie Cubierto con Trufa Cremosa", image: "img/brownie1.png", description: "Un brownie suave y jugoso, generosamente cubierto con nuestra trufa de chocolate cremosa y rica. Una capa extra de indulgencia para elevar tu experiencia de chocolate." },
+                    { id: 'brownie-glass-mediano', name: "Brownie con Glaseado Real", image: "img/real.jpg", description: "Un brownie delicado y húmedo, terminado con un ligero y dulce glaseado real, que añade un contraste sutil y una presentación elegante. La dulzura justa para un deleite refinado." }
+                ]
+            },
+            "BROWNIES MINI": {
+                priceType: "",
+                basePrice: "10 MXN",
+                items: [
+                    { id: 'brownie-trufa-mini', name: "Mini Brownie Trufado", image: "img/brownie1.png", description: "Nuestra versión en miniatura del brownie trufado, perfecto para un toque de indulgencia sin excesos. Cada bocado ofrece la misma riqueza y cremosidad del tamaño mediano." },
+                    { id: 'brownie-glass-mini', name: "Mini Brownie con Glaseado", image: "img/ww.jpg", description: "Pequeños y encantadores, estos mini brownies están cubiertos con un delicado glaseado, ideales para fiestas o para saborear un dulce ligeramente endulzado en cualquier momento." },
+                    { id: 'brownie-tradicional-mini', name: "Mini Brownie Tradicional", image: "img/qq.jpg", description: "La receta clásica de nuestro brownie en formato mini. Crujiente por fuera y suave por dentro, es la opción perfecta para un rápido y delicioso placer de chocolate." },
+                    { id: 'brownie-chispas-mini', name: "Mini Brownie con Chispas", image: "img/22.jpg", description: "Una versión compacta de nuestro brownie con chispas de chocolate, ideal para quienes buscan un dulce práctico y lleno de sabor, con la sorpresa de las chispas derretidas." },
+                    { id: 'brownie-nuez-mini', name: "Mini Brownie de Nueces", image: "img/33.jpg", description: "Pequeños bocados de brownie enriquecidos con trozos de nueces. Un snack rápido y sabroso que combina la dulzura del chocolate con la textura y sabor de la nuez." }
+                ]
+            },
+            "BROWNIES GRANDES": {
+                priceType: "",
+                basePrice: "315 MXN",
+                items: [
+                    { id: 'brownie-trufa-grande', name: "Brownie Gigante con Trufa", image: "img/brownie1.png", description: "Nuestro grandioso brownie, perfecto para compartir o para un evento especial. Generosamente cubierto con una trufa de chocolate exuberante, es una obra maestra de sabor y tamaño." },
+                    { id: 'brownie-glass-grande', name: "Brownie Grande con Glaseado", image: "img/44.jpg", description: "Un brownie en tamaño familiar, terminado con una capa elegante de glaseado dulce. Una opción sofisticada y deliciosa para cualquier celebración." },
+                    { id: 'brownie-tradicional-grande', name: "Brownie Grande Tradicional", image: "img/55.jpg", description: "La receta original de nuestro brownie, ahora en um formato grande e imponente. Ideal para grandes reuniones, manteniendo la calidad y el sabor que ya conoces y amas." },
+                    { id: 'brownie-chispas-grande', name: "Brownie Grande con Chispas", image: "img/66.jpg", description: "Disfruta de un brownie de tamaño generoso, relleno con una profusión de chispas de chocolate. Cada rebanada es una garantía de trocitos de chocolate derretido y felicidad." },
+                    { id: 'brownie-nuez-grande', name: "Brownie Grande de Nueces", image: "img/77.jpg", description: "La combinación robusta de nuestro brownie con la riqueza de las nueces en um formato grande, perfecto para compartir la alegría y el sabor inigualável de este dulce." }
+                ]
+            },
+            "BROWNIES GRANDES GOURMET": {
+                priceType: "",
+                basePrice: "360 MXN",
+                items: [
+                    { id: 'brownie-galleta-grande', name: "Brownie Gourmet Grande con Galleta", image: "img/88.jpg", description: "Nuestro brownie gourmet en tamaño grande, con trozos generosos de galletas crujientes. Una textura y sabor que sorprenden en cada bocado, ideal para momentos especiales." },
+                    { id: 'brownie-nutella-grande', name: "Brownie Gourmet Grande de Nutella", image: "img/nutella.jpg", description: "Una versión espectacular de nuestro brownie gourmet con Nutella, ahora en tamaño grande. Una celebración de la avellana y el chocolate para los paladares más exigentes." },
+                    { id: 'brownie-frutos-rojos-grande', name: "Brownie Gourmet Grande con Frutos Rojos", image: "img/99.jpg", description: "El grandioso brownie gourmet con la elegancia y frescura de los frutos rojos. Una combinación que proporciona un contraste delicioso entre lo dulce y lo ligeramente ácido." },
+                    { id: 'brownie-coffee-grande', name: "Brownie Gourmet Grande Espresso", image: "img/xx.jpg", description: "Para los apreciadores de café y chocolate, un brownie gourmet de grandes proporciones con un toque intenso de espresso. Una experiencia sensorial rica y memorable." },
+                    { id: 'brownie-nuez-chispas-grande', name: "Brownie Gourmet Grande de Nueces y Chispas", image: "img/brownie3.png", description: "Un opulento brownie gourmet, rico en nueces y chispas de chocolate, en un formato grande. La combinación perfecta de crujido, cremosidad y sabor para una experiencia lujosa." }
+                ]
+            }
+        };
+
+        // Datos para los 4 cards principales (Brigadeiro Chocolate, Beijinho, Mini Brownie Trufa, Mini Brownie Nuez)
+        const featuredProductsData = {
+            'brigadeiro-chocolate': {
+                titulo: allProductsData["BRIGADEIRO BRASILEÑO"].items[0].name,
+                imagem: allProductsData["BRIGADEIRO BRASILEÑO"].items[0].image,
+                descricao: allProductsData["BRIGADEIRO BRASILEÑO"].items[0].description,
+                valor: allProductsData["BRIGADEIRO BRASILEÑO"].basePrice + (allProductsData["BRIGADEIRO BRASILEÑO"].priceType ? ` ${allProductsData["BRIGADEIRO BRASILEÑO"].priceType}` : '')
+            },
+            'brigadeiro-beijinho': {
+                titulo: allProductsData["BRIGADEIRO BRASILEÑO"].items[3].name,
+                imagem: allProductsData["BRIGADEIRO BRASILEÑO"].items[3].image,
+                descricao: allProductsData["BRIGADEIRO BRASILEÑO"].items[3].description,
+                valor: allProductsData["BRIGADEIRO BRASILEÑO"].basePrice + (allProductsData["BRIGADEIRO BRASILEÑO"].priceType ? ` ${allProductsData["BRIGADEIRO BRASILEÑO"].priceType}` : '')
+            },
+            'brownie-trufa': {
+                titulo: allProductsData["BROWNIES MINI"].items[0].name,
+                imagem: allProductsData["BROWNIES MINI"].items[0].image, 
+                descricao: allProductsData["BROWNIES MINI"].items[0].description,
+                valor: allProductsData["BROWNIES MINI"].basePrice
+            },
+            'brownie-nuez': {
+                titulo: allProductsData["BROWNIES MINI"].items[4].name,
+                imagem: allProductsData["BROWNIES MINI"].items[4].image, 
+                descricao: allProductsData["BROWNIES MINI"].items[4].description,
+                valor: allProductsData["BROWNIES MINI"].basePrice
+            }
+        };
+
+
+        // === CONTROLES DEL MODAL DE PRODUCTO INDIVIDUAL ===
+        const modalContainer = document.getElementById('modal-container');
+        const modalTitulo = document.getElementById('modal-titulo');
+        const modalImagem = document.getElementById('modal-imagem-produto');
+        const modalDescricao = document.getElementById('modal-descricao');
+        const modalValor = document.getElementById('modal-valor');
+
+        function openModal(produtoId) { 
+            let produto = featuredProductsData[produtoId];
+            
+            if (!produto) {
+                for (const category in allProductsData) {
+                    const foundItem = allProductsData[category].items.find(item => item.id === produtoId);
+                    if (foundItem) {
+                        produto = {
+                            titulo: foundItem.name,
+                            imagem: foundItem.image,
+                            descricao: foundItem.description,
+                            valor: allProductsData[category].basePrice + (allProductsData[category].priceType ? ` ${allProductsData[category].priceType}` : '')
+                        };
+                        // Define que este modal foi aberto a partir do menu completo
+                        openedFromFullMenu = true; 
+                        break;
+                    }
+                }
+            } else {
+                // Se o produto for dos cards em destaque, não foi aberto do menu completo
+                openedFromFullMenu = false;
+            }
+
+            if (produto) {
+                modalTitulo.textContent = produto.titulo;
+                modalImagem.src = produto.imagem;
+                modalDescricao.textContent = produto.descricao;
+                modalValor.textContent = produto.valor;
+            }
+            modalContainer.classList.add('active');
+            document.addEventListener('keydown', handleEscKey);
+        }
+
+        function closeModal() {
+            modalContainer.classList.remove('active');
+            document.removeEventListener('keydown', handleEscKey);
+            // Se o modal foi aberto a partir do menu completo, reabra-o
+            if (openedFromFullMenu) {
+                openFullMenuModal();
+            }
+        }
+
+        function closeModalOutside(event) {
+            if (event.target.id === 'modal-container') {
+                closeModal();
+            }
+        }
+
+        // === CONTROLES DEL NUEVO MODAL DE MENÚ COMPLETO ===
+        const fullMenuModalContainer = document.getElementById('full-menu-modal-container');
+        const fullMenuBody = document.querySelector('#full-menu-modal-container .full-menu-body');
+
+        function openFullMenuModal() {
+            fullMenuBody.innerHTML = ''; // Limpa o conteúdo anterior
+
+            // Itera sobre as categorias e seus itens
+            for (const categoryName in allProductsData) {
+                const categoryData = allProductsData[categoryName];
+
+                // Cria um título para a categoria
+                const categoryTitle = document.createElement('h3');
+                categoryTitle.classList.add('full-menu-category-title');
+                categoryTitle.textContent = categoryName; // Usar o nome da categoria em português
+                fullMenuBody.appendChild(categoryTitle);
+
+                // Cria um container para os itens dentro da categoria (pode ser uma grade interna ou flex)
+                const categoryItemsContainer = document.createElement('div');
+                categoryItemsContainer.classList.add('full-menu-category-items');
+                fullMenuBody.appendChild(categoryItemsContainer);
+
+                categoryData.items.forEach(item => {
+                    const itemDiv = document.createElement('div');
+                    itemDiv.classList.add('full-menu-item');
+                    // Adiciona um onclick para abrir o modal individual de detalhes ao clicar no item do cardápio completo
+                    // Remova o closeFullMenuModal() daqui para que a lógica de "voltar" do modal individual lide com isso
+                    itemDiv.setAttribute('onclick', `openModal('${item.id}');`); 
+                    
+                    // Constrói o preço
+                    let itemPriceDisplay = categoryData.basePrice;
+                    if (categoryData.priceType) {
+                        itemPriceDisplay += ` ${categoryData.priceType}`;
+                    }
+
+                    itemDiv.innerHTML = `
+                        <img src="${item.image}" alt="${item.name}">
+                        <div class="item-info">
+                            <h3>${item.name}</h3>
+                            <p class="item-preco">${itemPriceDisplay}</p>
+                        </div>
+                        <button class="btn-add-carrinho-menu" onclick="event.stopPropagation(); window.open('https://wa.link/jz159w', '_blank');">Pedir aquí</button>
+                    `;
+                    categoryItemsContainer.appendChild(itemDiv);
+                });
+            }
+
+            fullMenuModalContainer.classList.add('active');
+            document.addEventListener('keydown', handleEscKey);
+        }
+
+        function closeFullMenuModal() {
+            fullMenuModalContainer.classList.remove('active');
+            document.removeEventListener('keydown', handleEscKey);
+        }
+
+        function closeFullMenuModalOutside(event) {
+            if (event.target.id === 'full-menu-modal-container') {
+                closeFullMenuModal();
+            }
+        }
+
+        // === FUNCIÓN GENERAL PARA ESC (Teclado) ===
+        function handleEscKey(event) {
+            if (event.key === 'Escape') {
+                if (modalContainer.classList.contains('active')) {
+                    closeModal(); // Chama closeModal que agora verifica openedFromFullMenu
+                } else if (fullMenuModalContainer.classList.contains('active')) {
+                    closeFullMenuModal();
+                }
+            }
+        }
+
+        // -------------------------------------------------------------------------------------
+        // CORREÇÃO: CÓDIGO JAVASCRIPT PARA SCROLL SUAVE (SMOOTH SCROLL)
+        // -------------------------------------------------------------------------------------
+        document.addEventListener('DOMContentLoaded', function() {
+            const menuToggle = document.getElementById('menu-toggle');
+            const mainNav = document.getElementById('main-nav'); 
+            const navLinks = mainNav ? mainNav.querySelectorAll('a[href^="#"]') : []; // Seleciona apenas links de âncora
+
+            // Ação de Clique do Botão Hambúrguer (Mantido para compatibilidade mobile com seu CSS)
+            if (menuToggle && mainNav) {
+                menuToggle.addEventListener('click', () => {
+                    mainNav.classList.toggle('active');
+                    document.body.classList.toggle('nav-open'); 
+                });
+            }
+
+            // 1. Lógica do Scroll Suave
+            navLinks.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    // Impede o salto instantâneo padrão do navegador
+                    e.preventDefault(); 
+                    
+                    const targetId = this.getAttribute('href');
+                    if (targetId === '#') {
+                        // Rola para o topo da página se for o link 'Inicio'
+                        window.scrollTo({
+                            top: 0,
+                            behavior: 'smooth'
+                        });
+                    } else {
+                        const targetElement = document.querySelector(targetId);
+                        
+                        if (targetElement) {
+                            targetElement.scrollIntoView({
+                                behavior: 'smooth', // A chave para o efeito de deslizar!
+                                block: 'start' // Onde a seção deve parar (no topo da viewport)
+                            });
+                        }
+                    }
+
+                    // 2. Fecha o menu mobile após o clique (se estiver aberto)
+                    if (mainNav && mainNav.classList.contains('active')) {
+                        mainNav.classList.remove('active');
+                        document.body.classList.remove('nav-open');
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
