@@ -891,3 +891,97 @@ footer p {
         font-size: 0.8rem;
     }
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.brigadeiro-personalizado {
+    text-align: center;
+    padding: 60px 20px; /* Ajuste o padding conforme necessário */
+    background-color: #ffffff; /* Fundo branco ou outra cor que combine com seu site */
+    /* Se quiser, pode adicionar uma margem superior para separar das seções anteriores */
+    margin-top: 40px; 
+}
+
+.brigadeiro-personalizado .container {
+    max-width: 800px; /* Largura máxima para centralizar o conteúdo */
+    margin: 0 auto; /* Centraliza o container */
+}
+
+.brigadeiro-personalizado h2 {
+    font-size: 2.5em; /* Tamanho do título */
+    color: #333; /* Cor do texto */
+    margin-bottom: 30px; /* Espaço abaixo do título */
+    font-family: 'Arial', sans-serif; /* Use a fonte do seu site */
+}
+
+.brigadeiro-personalizado .video-container {
+    position: relative;
+    width: 100%;
+    padding-bottom: 56.25%; /* Proporção 16:9 para vídeos responsivos */
+    height: 0;
+    margin-bottom: 40px; /* Espaço abaixo do vídeo */
+    background-color: #eee; /* Cor de fundo enquanto o vídeo carrega */
+    border-radius: 8px; /* Cantos arredondados */
+    overflow: hidden; /* Garante que o iframe não "vaze" */
+}
+
+.brigadeiro-personalizado .video-container iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+.brigadeiro-personalizado .btn-pedir-aqui {
+    display: inline-block;
+    background-color: #7a5f50; /* Cor marrom, similar à do seu rodapé */
+    color: #fff;
+    padding: 15px 40px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 1.2em;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+    border: none;
+    cursor: pointer;
+}
+
+.brigadeiro-personalizado .btn-pedir-aqui:hover {
+    background-color: #a0632e; /* Cor mais clara ao passar o mouse */
+}
+
+/* Media Queries para responsividade */
+@media (max-width: 768px) {
+    .brigadeiro-personalizado h2 {
+        font-size: 1.8em;
+    }
+    .brigadeiro-personalizado .btn-pedir-aqui {
+        font-size: 1em;
+        padding: 12px 30px;
+    }
+}
+
+@media (max-width: 480px) {
+    .brigadeiro-personalizado h2 {
+        font-size: 1.5em;
+    }
+    .brigadeiro-personalizado .video-container {
+        margin-bottom: 30px;
+    }
+}
