@@ -44,13 +44,13 @@
             <div class="card card-clicavel" onclick="openModal('brigadeiro-chocolate')">
                 <img src="img/brigadeiro1.png" alt="Brigadeiro Chocolate">
                 <h3>Brigadeiro Brasileño de Chocolate</h3>
-                <p>Precio: 15 MXN</p>
+                
             </div>
             
             <div class="card card-clicavel" onclick="openModal('brigadeiro-beijinho')">
                 <img src="img/brigadeiro2.png" alt="Brigadeiro Beijinho">
                 <h3>Brigadeiro Brasileño de Besito</h3>
-                <p>Precio: 15 MXN</p>
+                
             </div>
 
             <div class="card card-clicavel" onclick="openModal('brownie-trufa')">
@@ -196,7 +196,8 @@
                 <div class="modal-detalhes">
                     <h4>Descripción del Producto:</h4>
                     <p id="modal-descricao"></p> 
-                    <p class="modal-preco">
+                    <!-- MODIFICACIÓN: Eliminar la sección de precio para productos de brigadeiro -->
+                    <p class="modal-preco" id="modal-preco-container">
                         <span class="label-preco">Precio:</span> 
                         <span id="modal-valor"></span> 
                     </p>
@@ -247,7 +248,7 @@
                 items: [
                     { id: 'brownie-nutella-diferente', name: "Brownie de Nutella Especial", image: "img/nutella.jpg", description: "Nuestro brownie gourmet elevado con generosas capas de Nutella, creando una sinfonía de sabores de chocolate y avellana. Una indulgencia irresistible para los amantes de la icónica crema." },
                     { id: 'brownie-topping-brigadeiro', name: "Brownie con Topping de Brigadeiro Belga", image: "img/Imagem.jpg", description: "Un brownie suave y denso, coronado con una espesa y cremosa capa de nuestro brigadeiro belga exclusivo. La unión perfecta de dos pasiones en un solo bocado." },
-                    { id: 'brownie-galleta', name: "Brownie Crujiente de Galleta", image: "img/bb.jpg", description: "Combinamos la riqueza del brownie con trozos crujientes de galletas premium, añadiendo una textura sorprendente a cada bocado. Una experiencia divertida y deliciosa para tu paladar." },
+                    { id: 'brownie-galleta', name: "Brownie Crujiente de Galleta", image: "img/bb.jpg", description: "Combinamos la riqueza del brownie con trozos crujientes de galletas premium, añadiendo una textura sorprendente a cada bocado. Una experiencia divertida e deliciosa para tu paladar." },
                     { id: 'brownie-frutos-rojos', name: "Brownie con Frutos Rojos Frescos", image: "img/aa.jpg", description: "El clásico brownie encuentra la acidez refrescante de los frutos rojos (arándanos, frambuesas y fresas). Una combinación vibrante que equilibra la dulzura y la ligereza." },
                     { id: 'brownie-nuez-chispas', name: "Brownie de Nueces con Chispas de Chocolate", image: "img/brownie3.png", description: "Un brownie aterciopelado enriquecido con nueces crujientes y delicadas chispas de chocolate que se derriten en la boca. La combinación perfecta de sabores y texturas para un deleite sofisticado." },
                     { id: 'brownie-coffee', name: "Brownie Espresso Intenso", image: "img/ll.jpg", description: "Para los amantes del café, un brownie con un toque marcado de espresso, que realza el sabor del chocolate e proporciona una experiencia aromática e energizante. Ideal para acompañar tu café o como postre." }
@@ -261,7 +262,7 @@
                     { id: 'brownie-chispas-mediano', name: "Brownie con Chispas de Chocolate", image: "img/yy.jpg", description: "La receta clásica mejorada con la adición generosa de chispas de chocolate, que se derriten suavemente en cada bocado, intensificando el placer. Un favorito para todas las edades." },
                     { id: 'brownie-nuez-mediano', name: "Brownie de Nueces Crujientes", image: "img/uu.jpg", description: "Disfruta de la rica textura del brownie complementada por el crujido de las nueces frescas. Una combinación atemporal que añade un toque de sofisticação e sabor a madera." },
                     { id: 'brownie-trufa-mediano', name: "Brownie Cubierto con Trufa Cremosa", image: "img/brownie1.png", description: "Un brownie suave y jugoso, generosamente cubierto con nuestra trufa de chocolate cremosa y rica. Una capa extra de indulgencia para elevar tu experiencia de chocolate." },
-                    { id: 'brownie-glass-mediano', name: "Brownie con Glaseado Real", image: "img/real.jpg", description: "Un brownie delicado y húmedo, terminado con un ligero y dulce glaseado real, que añade un contraste sutil y una presentación elegante. La dulzura justa para un deleite refinado." }
+                    { id: 'brownie-glass-mediano', name: "Brownie con Glaseado Real", image: "img/real.jpg", description: "Un brownie delicado y húmedo, terminado con un ligero y dulce glaseado real, que añade un contraste sutil e una presentación elegante. La dulzura justa para un deleite refinado." }
                 ]
             },
             "BROWNIES MINI": {
@@ -283,7 +284,7 @@
                     { id: 'brownie-glass-grande', name: "Brownie Grande con Glaseado", image: "img/44.jpg", description: "Un brownie en tamaño familiar, terminado con una capa elegante de glaseado dulce. Una opción sofisticada y deliciosa para cualquier celebración." },
                     { id: 'brownie-tradicional-grande', name: "Brownie Grande Tradicional", image: "img/55.jpg", description: "La receta original de nuestro brownie, ahora en um formato grande e imponente. Ideal para grandes reuniones, manteniendo la calidad y el sabor que ya conoces y amas." },
                     { id: 'brownie-chispas-grande', name: "Brownie Grande con Chispas", image: "img/66.jpg", description: "Disfruta de un brownie de tamaño generoso, relleno con una profusión de chispas de chocolate. Cada rebanada es una garantía de trocitos de chocolate derretido y felicidad." },
-                    { id: 'brownie-nuez-grande', name: "Brownie Grande de Nueces", image: "img/77.jpg", description: "La combinación robusta de nuestro brownie con la riqueza de las nueces en um formato grande, perfecto para compartir la alegría y el sabor inigualável de este dulce." }
+                    { id: 'brownie-nuez-grande', name: "Brownie Grande de Nueces", image: "img/77.jpg", description: "La combinación robusta de nuestro brownie con la riqueza de las nueces en um formato grande, perfecto para compartir la alegría y el sabor inigualable de este dulce." }
                 ]
             },
             "BROWNIES GRANDES GOURMET": {
@@ -305,25 +306,29 @@
                 titulo: allProductsData["BRIGADEIRO BRASILEÑO"].items[0].name,
                 imagem: allProductsData["BRIGADEIRO BRASILEÑO"].items[0].image,
                 descricao: allProductsData["BRIGADEIRO BRASILEÑO"].items[0].description,
-                valor: allProductsData["BRIGADEIRO BRASILEÑO"].basePrice + (allProductsData["BRIGADEIRO BRASILEÑO"].priceType ? ` ${allProductsData["BRIGADEIRO BRASILEÑO"].priceType}` : '')
+                valor: allProductsData["BRIGADEIRO BRASILEÑO"].basePrice + (allProductsData["BRIGADEIRO BRASILEÑO"].priceType ? ` ${allProductsData["BRIGADEIRO BRASILEÑO"].priceType}` : ''),
+                isBrigadeiro: true
             },
             'brigadeiro-beijinho': {
                 titulo: allProductsData["BRIGADEIRO BRASILEÑO"].items[3].name,
                 imagem: allProductsData["BRIGADEIRO BRASILEÑO"].items[3].image,
                 descricao: allProductsData["BRIGADEIRO BRASILEÑO"].items[3].description,
-                valor: allProductsData["BRIGADEIRO BRASILEÑO"].basePrice + (allProductsData["BRIGADEIRO BRASILEÑO"].priceType ? ` ${allProductsData["BRIGADEIRO BRASILEÑO"].priceType}` : '')
+                valor: allProductsData["BRIGADEIRO BRASILEÑO"].basePrice + (allProductsData["BRIGADEIRO BRASILEÑO"].priceType ? ` ${allProductsData["BRIGADEIRO BRASILEÑO"].priceType}` : ''),
+                isBrigadeiro: true
             },
             'brownie-trufa': {
                 titulo: allProductsData["BROWNIES MINI"].items[0].name,
                 imagem: allProductsData["BROWNIES MINI"].items[0].image, 
                 descricao: allProductsData["BROWNIES MINI"].items[0].description,
-                valor: allProductsData["BROWNIES MINI"].basePrice
+                valor: allProductsData["BROWNIES MINI"].basePrice,
+                isBrigadeiro: false
             },
             'brownie-nuez': {
                 titulo: allProductsData["BROWNIES MINI"].items[4].name,
                 imagem: allProductsData["BROWNIES MINI"].items[4].image, 
                 descricao: allProductsData["BROWNIES MINI"].items[4].description,
-                valor: allProductsData["BROWNIES MINI"].basePrice
+                valor: allProductsData["BROWNIES MINI"].basePrice,
+                isBrigadeiro: false
             }
         };
 
@@ -334,9 +339,11 @@
         const modalImagem = document.getElementById('modal-imagem-produto');
         const modalDescricao = document.getElementById('modal-descricao');
         const modalValor = document.getElementById('modal-valor');
+        const modalPrecoContainer = document.getElementById('modal-preco-container');
 
         function openModal(produtoId) { 
             let produto = featuredProductsData[produtoId];
+            let isBrigadeiroProduct = false;
             
             if (!produto) {
                 for (const category in allProductsData) {
@@ -346,8 +353,10 @@
                             titulo: foundItem.name,
                             imagem: foundItem.image,
                             descricao: foundItem.description,
-                            valor: allProductsData[category].basePrice + (allProductsData[category].priceType ? ` ${allProductsData[category].priceType}` : '')
+                            valor: allProductsData[category].basePrice + (allProductsData[category].priceType ? ` ${allProductsData[category].priceType}` : ''),
+                            isBrigadeiro: category === "BRIGADEIRO BRASILEÑO"
                         };
+                        isBrigadeiroProduct = category === "BRIGADEIRO BRASILEÑO";
                         // Define que este modal foi aberto a partir do menu completo
                         openedFromFullMenu = true; 
                         break;
@@ -356,6 +365,7 @@
             } else {
                 // Se o produto for dos cards em destaque, não foi aberto do menu completo
                 openedFromFullMenu = false;
+                isBrigadeiroProduct = produto.isBrigadeiro;
             }
 
             if (produto) {
@@ -363,6 +373,13 @@
                 modalImagem.src = produto.imagem;
                 modalDescricao.textContent = produto.descricao;
                 modalValor.textContent = produto.valor;
+                
+                // MODIFICACIÓN: Ocultar la sección de precio para productos de brigadeiro
+                if (isBrigadeiroProduct) {
+                    modalPrecoContainer.style.display = 'none';
+                } else {
+                    modalPrecoContainer.style.display = 'block';
+                }
             }
             modalContainer.classList.add('active');
             document.addEventListener('keydown', handleEscKey);
@@ -394,10 +411,16 @@
             for (const categoryName in allProductsData) {
                 const categoryData = allProductsData[categoryName];
 
+                // MODIFICACIÓN: Cambiar "BRIGADEIRO BRASILEÑO" por "BRIGADEIRO BRASILEÑO SIN GLUTEN"
+                let displayCategoryName = categoryName;
+                if (categoryName === "BRIGADEIRO BRASILEÑO") {
+                    displayCategoryName = "BRIGADEIRO BRASILEÑO SIN GLUTEN";
+                }
+
                 // Cria um título para a categoria
                 const categoryTitle = document.createElement('h3');
                 categoryTitle.classList.add('full-menu-category-title');
-                categoryTitle.textContent = categoryName; // Usar o nome da categoria em português
+                categoryTitle.textContent = displayCategoryName; // Usar el nombre modificado
                 fullMenuBody.appendChild(categoryTitle);
 
                 // Cria um container para os itens dentro da categoria (pode ser uma grade interna ou flex)
@@ -412,17 +435,22 @@
                     // Remova o closeFullMenuModal() daqui para que a lógica de "voltar" do modal individual lide com isso
                     itemDiv.setAttribute('onclick', `openModal('${item.id}');`); 
                     
-                    // Constrói o preço
+                    // MODIFICACIÓN: Para la categoría "BRIGADEIRO BRASILEÑO", mostrar solo el nombre sin precio
                     let itemPriceDisplay = categoryData.basePrice;
                     if (categoryData.priceType) {
                         itemPriceDisplay += ` ${categoryData.priceType}`;
                     }
 
+                    // Si es la categoría de brigadeiros, no mostrar precio
+                    const priceHtml = categoryName === "BRIGADEIRO BRASILEÑO" 
+                        ? '' 
+                        : `<p class="item-preco">${itemPriceDisplay}</p>`;
+
                     itemDiv.innerHTML = `
                         <img src="${item.image}" alt="${item.name}">
                         <div class="item-info">
                             <h3>${item.name}</h3>
-                            <p class="item-preco">${itemPriceDisplay}</p>
+                            ${priceHtml}
                         </div>
                         <button class="btn-add-carrinho-menu" onclick="event.stopPropagation(); window.open('https://wa.link/jz159w', '_blank');">Pedir aquí</button>
                     `;
@@ -480,7 +508,7 @@
                     
                     const targetId = this.getAttribute('href');
                     if (targetId === '#') {
-                        // Rola para o topo da página se for o link 'Inicio'
+                        // Rola para el topo de la página si es el link 'Inicio'
                         window.scrollTo({
                             top: 0,
                             behavior: 'smooth'
@@ -490,13 +518,13 @@
                         
                         if (targetElement) {
                             targetElement.scrollIntoView({
-                                behavior: 'smooth', // A chave para o efeito de deslizar!
-                                block: 'start' // Onde a seção deve parar (no topo da viewport)
+                                behavior: 'smooth', // La clave para el efecto de deslizar!
+                                block: 'start' // Donde la sección debe parar (en el topo de la viewport)
                             });
                         }
                     }
 
-                    // 2. Fecha o menu mobile após o clique (se estiver aberto)
+                    // 2. Cierra el menú móvil después del clic (si está abierto)
                     if (mainNav && mainNav.classList.contains('active')) {
                         mainNav.classList.remove('active');
                         document.body.classList.remove('nav-open');
